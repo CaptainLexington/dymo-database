@@ -7,18 +7,28 @@
   },
   "wheels": {
     "3000-24" {
-      "name": "3000-24",
+      "model-number": "",
+      "part-number": "3000-24",
       "orientation": "vertical", // Options: vertical, horizontal
-      "letter_style": "block", // Options: Block, Cursivea
+      "letter_style": "block", // Options: Block, Cursivedsy
       "letter_height": "160", //in thousandths of an inch
       "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ→←↑↓./aco&-012345689"
     },
     "906659": {
-      "name": "906659",
+      "model-number": "906659",
+      "part-number": "3000-35",
+      "orientation": "horizontal",
+      "letter_style": "block",
+      "letter_height": "200",
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ./0123456789"
+    },
+    "905987" {
+      "model-number": "905987",
+      "part-number": "3000-22",
       "orientation": "horizontal",
       "letter_style": "block",
       "letter_height": "180",
-      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ./0123456789"
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ./-'$,012345689"
     }
   },
   "tapes":[
